@@ -1,0 +1,133 @@
+{
+ "comparison": [
+  {
+   "model": "ANN_baseline",
+   "parameters": 235146,
+   "test_accuracy": 0.889,
+   "train_minutes_cpu": 0.6745,
+   "ms_per_image": 0.0242,
+   "errors_per_1000": 111.0
+  },
+  {
+   "model": "CNN_simple",
+   "parameters": 421642,
+   "test_accuracy": 0.9138,
+   "train_minutes_cpu": 1.7024,
+   "ms_per_image": 0.0669,
+   "errors_per_1000": 86.0
+  },
+  {
+   "model": "CNN_improved",
+   "parameters": 468106,
+   "test_accuracy": 0.9242,
+   "train_minutes_cpu": 16.0793,
+   "ms_per_image": 0.2621,
+   "errors_per_1000": 76.0
+  }
+ ],
+ "per_class": {
+  "T-shirt/top": {
+   "precision": 0.881,
+   "recall": 0.87,
+   "f1-score": 0.876
+  },
+  "Trouser": {
+   "precision": 0.997,
+   "recall": 0.982,
+   "f1-score": 0.989
+  },
+  "Pullover": {
+   "precision": 0.885,
+   "recall": 0.895,
+   "f1-score": 0.89
+  },
+  "Dress": {
+   "precision": 0.908,
+   "recall": 0.937,
+   "f1-score": 0.922
+  },
+  "Coat": {
+   "precision": 0.903,
+   "recall": 0.843,
+   "f1-score": 0.872
+  },
+  "Sandal": {
+   "precision": 0.985,
+   "recall": 0.985,
+   "f1-score": 0.985
+  },
+  "Shirt": {
+   "precision": 0.76,
+   "recall": 0.798,
+   "f1-score": 0.779
+  },
+  "Sneaker": {
+   "precision": 0.959,
+   "recall": 0.98,
+   "f1-score": 0.969
+  },
+  "Bag": {
+   "precision": 0.992,
+   "recall": 0.991,
+   "f1-score": 0.991
+  },
+  "Ankle boot": {
+   "precision": 0.981,
+   "recall": 0.961,
+   "f1-score": 0.971
+  }
+ },
+ "top_confusions": [
+  {
+   "count": 92,
+   "actual": "T-shirt/top",
+   "predicted_as": "Shirt"
+  },
+  {
+   "count": 92,
+   "actual": "Shirt",
+   "predicted_as": "T-shirt/top"
+  },
+  {
+   "count": 70,
+   "actual": "Coat",
+   "predicted_as": "Shirt"
+  },
+  {
+   "count": 62,
+   "actual": "Pullover",
+   "predicted_as": "Shirt"
+  },
+  {
+   "count": 59,
+   "actual": "Coat",
+   "predicted_as": "Pullover"
+  },
+  {
+   "count": 53,
+   "actual": "Shirt",
+   "predicted_as": "Coat"
+  }
+ ],
+ "threshold": {
+  "t": 0.94,
+  "coverage": 0.7582,
+  "accuracy": 0.9907676074914271
+ },
+ "best_test_accuracy": 0.9242,
+ "epochs": {
+  "ann": 22,
+  "cnn_simple": 10,
+  "cnn_improved": 14
+ },
+ "best_val": {
+  "ann": 0.8971666693687439,
+  "cnn_simple": 0.9129999876022339,
+  "cnn_improved": 0.9293333292007446
+ },
+ "final_gap": {
+  "ann": 0.018888890743255615,
+  "cnn_simple": 0.045574069023132324,
+  "cnn_improved": -0.019259274005889893
+ }
+}

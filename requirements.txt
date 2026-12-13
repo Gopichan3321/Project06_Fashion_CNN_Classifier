@@ -1,0 +1,9 @@
+tensorflow>=2.20  # or tensorflow-cpu
+keras>=3.10
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pillow
+jupyter
